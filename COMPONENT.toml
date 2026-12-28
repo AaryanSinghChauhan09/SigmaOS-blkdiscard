@@ -1,0 +1,14 @@
+[component]
+name = "SigmaOS-blkdiscard"
+version = "0.1.0"
+description = "Discard block device sectors via BLKDISCARD/BLKZEROOUT/BLKSECDISCARD ioctls with sector-alignment checks and libblkid signature probing (util-linux blkdiscard port)"
+kind = "cli-tool"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-blkdiscard"
+
+[contract]
+provides = ["blkdiscard"]
+depends_on = []
+
+[maturity]
+status = "implemented"
