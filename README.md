@@ -1,4 +1,4 @@
-# SigmaOS-blkdiscard
+# SigmaOS-SigmaOS-blkdiscard
 
 Discard block device sectors — a faithful Rust port of util-linux
 `blkdiscard(8)` (v2.41.3).

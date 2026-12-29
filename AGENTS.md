@@ -1,4 +1,4 @@
-# AGENTS.md — blkdiscard
+# AGENTS.md — SigmaOS-blkdiscard
 
 ## Build & Test
 
