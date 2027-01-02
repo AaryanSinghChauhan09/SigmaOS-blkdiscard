@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [blkdiscard_Wiki](blkdiscard_Wiki.md) — SigmaOS-blkdiscard Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-blkdiscard — Development Plan
 
 ## Fleet
 
